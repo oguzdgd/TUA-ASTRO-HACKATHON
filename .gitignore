@@ -1,0 +1,22 @@
+# Virtual environments
+venv/
+env/
+.env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large data files
+LRO_LOLA_DEM_Global_128ppd_v04
+LRO_LOLA_DEM_Global_128ppd_v04*
+*.tif
+*.tiff
+*.nc
+
+# Output directories
+temp_avg_hour/
+
+# Editor files
+.vscode/

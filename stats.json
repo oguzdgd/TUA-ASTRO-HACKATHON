@@ -1,0 +1,12 @@
+{
+  "grid_boyutu": 800,
+  "risk_weight": 6.0,
+  "otonom_rota": {
+    "toplam_mesafe_m": 244981,
+    "adim_sayisi": 785,
+    "ort_risk": 0.091,
+    "max_risk": 0.479,
+    "max_egim_derece": 39.9,
+    "guvenli_adim_orani": 0.983
+  }
+}
